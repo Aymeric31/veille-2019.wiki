@@ -2,7 +2,7 @@
 
 - [Preload, prefetch and other <link> tags](https://3perf.com/blog/link-rels/)
 
-**Résumer: **
+**Résumer:**
 
 ```<link rel="preload">``` – when you’ll need a resource in a few seconds
 
