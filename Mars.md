@@ -14,4 +14,7 @@
 
 ```<link rel="prerender">``` – when you’re certain users will navigate to a specific page, and you want to speed it up
 > 
+**Front - Javascript:**
 
+* [Micromodal.js](https://micromodal.now.sh/): : Accessible Modal Dialogs
+* [CKEditor 5 v12 released:](https://ckeditor.com/blog/CKEditor-5-v12.0.0-with-inline-widgets-and-distraction-free-editor-released/) 
