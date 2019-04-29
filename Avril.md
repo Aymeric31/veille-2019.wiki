@@ -7,5 +7,5 @@
 * [Lorem Picsum](https://picsum.photos/): Lorem Ipsum pour photos
 
 ## Bonnes Pratiques
-[Node Js](https://github.com/i0natan/nodebestpractices): Best practice de node Js
-[JavaScript](https://davidwalsh.name/javascript-tricks): 7 usefull Tricks
+* [Node Js](https://github.com/i0natan/nodebestpractices): Best practice de node Js
+* [JavaScript](https://davidwalsh.name/javascript-tricks): 7 usefull Tricks
